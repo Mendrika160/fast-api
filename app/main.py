@@ -4,6 +4,7 @@ from fastapi import FastAPI
 from sqlalchemy import text
 
 from app.api import api_router
+from app.core.error_handlers import register_error_handlers
 from app.db.session import get_engine
 
 logger = logging.getLogger("uvicorn.error")
@@ -11,6 +12,7 @@ logger = logging.getLogger("uvicorn.error")
 
 def create_app() -> FastAPI:
     app = FastAPI(title="Demo FastAPI")
+    register_error_handlers(app)
     app.include_router(api_router)
 
     @app.on_event("startup")
