@@ -16,6 +16,7 @@ sys.path.append(str(BASE_DIR))
 from app.core.config import get_settings  # noqa: E402
 from app.db.base import Base  # noqa: E402
 from app.features.users import models as _users_models  # noqa: F401, E402
+from app.features.accounts import models as _accounts_models  # noqa: F401, E402
 
 settings = get_settings()
 if settings.database_url:
