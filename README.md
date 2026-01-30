@@ -24,6 +24,13 @@ pip install "fastapi[standard]"
 pip install sqlalchemy alembic psycopg2-binary
 ```
 
+## Tests
+```bash
+source venv/bin/activate
+python3 -m pip install fastapi "uvicorn[standard]" sqlalchemy alembic psycopg2-binary pytest httpx
+python3 -m pytest
+```
+
 ## Configuration
 Crée un fichier `.env` à la racine :
 ```bash

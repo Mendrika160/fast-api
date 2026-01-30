@@ -72,7 +72,7 @@ class UserRead(BaseModel):
     name: str
     email: EmailStr
     created_at: datetime
-    updated_at: datetime | None
+    updated_at: datetime | None = None
 
     class Config:
         from_attributes = True
